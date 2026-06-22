@@ -1,12 +1,6 @@
 # Bank Transaction System
 
-# README.md
-
-# Simple C Banking System
-
 A basic, text-based banking application written in C. It lets users create accounts, deposit money, withdraw money, and check balances while saving all data to a text file.
-
-This project was built for the *Programming for Engineers* course at International University – VNU HCM.
 
 ## Main Features
 
